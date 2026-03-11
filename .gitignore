@@ -6,15 +6,21 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
-# Add more patterns here:
-# - Virtual environment:
- .venv/
-# - Data files:
+# Virtual environment
+.venv/
+#  Data files
 *.csv
 *.parquet
 *.xlsx
 data/raw/
-# - Secrets:
+# Secrets
 .env
-# - OS artifacts:
+*.key
+*.pem
+# OS artifacts
 .DS_Store
+Thumbs.db
+
+
+
+
